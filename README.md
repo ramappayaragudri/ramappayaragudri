@@ -7,13 +7,9 @@
 <p align="center">
   <a href="mailto:rameshyaragudri101@gmail.com"><img src="https://img.shields.io/badge/Gmail-rameshyaragudri101%40gmail.com-EA4335?logo=gmail&logoColor=white&style=for-the-badge" /></a>
   <a href="#"><img src="https://img.shields.io/badge/LinkedIn-Ramappa%20Yaragudri-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" /></a>
-  <img src="https://img.shields.io/badge/Open%20To-Collaborations%20%26%20Open%20Source-brightgreen?style=for-the-badge" />
 </p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=120&section=footer" />
 </div>
 
----
-
-⭐ *"Code. Learn. Build. Repeat."*
